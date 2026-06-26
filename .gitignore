@@ -1,0 +1,26 @@
+# Datos crudos grandes: no subir a GitHub ni Streamlit Cloud.
+datos/
+*.csv.tmp
+
+# Evidencias pesadas o locales.
+output/evidencias/
+artifacts/
+
+# Mantener resultados agregados pequenos para el dashboard.
+!output/
+!output/resultados/
+!output/resultados/**
+
+# Archivos temporales.
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Entornos locales.
+.venv/
+venv/
+env/
+
+# Sistema operativo.
+Thumbs.db
+.DS_Store
